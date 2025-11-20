@@ -1,0 +1,6 @@
+vm_id,display_name,os_type,os_distro,env_type,host_or_ip,port,auth_method,username,password_or_key,ntp_policy_group,av_product,log_policy_group
+vm001,Web Server 01,linux,ubuntu,onprem,192.168.1.10,22,ssh_key,admin,/path/to/key.pem,default,clamav,default
+vm002,DB Server 01,linux,centos,onprem,192.168.1.20,22,password,admin,password123,default,eset,default
+vm003,App Server 01,windows,windows,onprem,192.168.1.30,5986,password,Administrator,AdminPass123,default,defender,default
+vm004,Azure Web,linux,ubuntu,azure,subscription-id/resource-group/vm-name,0,managed_identity,,,default,defender,default
+vm005,AWS API,linux,redhat,aws,us-east-1/i-1234567890abcdef0,0,managed_identity,,,default,clamav,default

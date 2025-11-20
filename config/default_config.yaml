@@ -1,0 +1,32 @@
+# VM Health Checker - Default Configuration
+
+# Resource usage thresholds
+thresholds:
+  cpu_usage_percent: 95.0
+  memory_usage_percent: 95.0
+  disk_usage_percent: 95.0
+  av_definition_age_days: 3
+  av_scan_age_days: 30
+  security_update_age_days: 60
+  log_retention_days: 180
+
+# NTP server configuration
+ntp_servers:
+  approved_servers:
+    - "NTP.iead.local"
+    - "watch.stdtime.gov.tw"
+  pattern_matches:
+    - "IEDC*.iead.local"
+
+# Password policy requirements
+password_policy:
+  privileged_min_length: 12
+  high_privilege_min_length: 8
+  max_password_age_days: 90
+  complexity_classes_required: 3
+
+# Timeout settings (in seconds)
+timeouts:
+  connection_timeout: 30
+  command_timeout: 60
+  vm_check_timeout: 600
